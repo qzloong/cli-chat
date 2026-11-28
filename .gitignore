@@ -1,0 +1,14 @@
+# .env 不进仓库（里面有 API key）
+.env
+
+# 虚拟环境
+.venv/
+venv/
+
+# Python 运行产物
+__pycache__/
+*.pyc
+
+# 编辑器
+.idea/
+.vscode/
